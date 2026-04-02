@@ -38,7 +38,7 @@ Open `http://localhost:8501`
 
 > Note: The `best/` folder is ~337MB. GitHub supports files up to 100MB individually
 > but the folder contains many small files so it should be fine. If you hit limits,
-> use Git LFS or host on HuggingFace Hub.
+> use Git LFS or host on HuggingFace 
 
 ## Model Architecture
 
