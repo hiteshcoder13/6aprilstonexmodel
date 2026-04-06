@@ -106,7 +106,7 @@ def get_num_classes_from_ckpt(path):
 
 # ── LOAD MODEL ─────────────────────────────────────────────────────
 @st.cache_resource
-def load_model(ckpt_path="best.ckpt"):
+def load_model(ckpt_path="Copy of best.ckpt"):
     try:
         device = torch.device("cpu")
         abs_path = os.path.abspath(ckpt_path)
@@ -161,7 +161,7 @@ def predict(image: Image.Image, model, top_k=5):
 # ── UI ─────────────────────────────────────────────────────────────
 st.title("🪨 Stonex - Stone Classifier")
 
-model, err = load_model("best.ckpt")
+model, err = load_model("Copy of best.ckpt")
 
 if err:
     st.error(err)
